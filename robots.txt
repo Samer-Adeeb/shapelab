@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samer-adeeb.github.io/shapelab/sitemap.xml
